@@ -724,3 +724,18 @@ html[dir='rtl'] .bismillah {
     gap: 0.75rem;
   }
 }
+
+/* Photos are set here, not inline, so their paths resolve from this file on every page. */
+.photo-kaaba {
+  --photo: url('images/kaaba.jpg');
+}
+.photo-medina {
+  --photo: url('images/medina.jpg');
+  --photo-pos: center 80%;
+}
+.photo-blue-mosque {
+  --photo: url('images/blue-mosque.jpg');
+}
+.photo-hassan-ii {
+  --photo: url('images/hassan-ii.jpg');
+}
